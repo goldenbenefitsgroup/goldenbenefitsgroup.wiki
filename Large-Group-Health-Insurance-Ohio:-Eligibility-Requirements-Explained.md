@@ -18,7 +18,7 @@ Insurance companies often require a percentage of eligible employees to enrol in
 
 These plans usually cover employees and their families. This can include spouses and children, depending on the plan. Some plans also offer benefits like dental and vision insurance, life insurance and wellness programs.
 
-Companies can choose how much of the premium they want to pay for their employees. Offering benefits can make employees happier, reduce turnover and help recruit new employees. [**Call Now**](tel:5673566084) to speak with an experienced insurance advisor and explore the best coverage options for your business.
+Companies can choose how much of the premium they want to pay for their employees. Offering benefits can make employees happier, reduce turnover and help recruit new employees. **Call Now** : **5673566084** to speak with an experienced insurance advisor and explore the best coverage options for your business.
 
 Companies that offer group health insurance must follow federal laws, including the Affordable Care Act. They must provide health insurance that meets certain standards.
 
