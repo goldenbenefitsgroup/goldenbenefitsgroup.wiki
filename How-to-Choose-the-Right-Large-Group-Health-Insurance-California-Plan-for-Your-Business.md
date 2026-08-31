@@ -18,7 +18,7 @@ A plan that has a monthly cost might end up being more expensive if employees ne
 
 Access to health care is very important. Employees usually want to see doctors, specialists and hospitals that they already know and trust. Check if the plans you are looking at include doctors and hospitals that're easy for your workers to get to.
 
-Also find out what type of network the plan uses, like HMO or PPO and what happens if employees need care outside the network. Comparing these details can help you choose an employer group health insurance plan California that your business can feel good about offering. [_**Call Now**_](tel:567-356-6084) to learn more about network options and available group health insurance plans.
+Also find out what type of network the plan uses, like HMO or PPO and what happens if employees need care outside the network. Comparing these details can help you choose an employer group health insurance plan California that your business can feel good about offering. Call Now to learn more about network options and available group health insurance plans.
 
 **4. Look at How Flexible the Plan is and What Benefits it Offers**
 
