@@ -1,6 +1,6 @@
 Choosing the right health benefits can have a big impact on how happy employees feel, how long they stay with the company and how well the business can plan for the future. For companies that have a lot of workers picking [_**Large Group Health Insurance California**_](https://goldenbenefitsgroup.com/) coverage needs to be done carefully. You need to think about the costs, the benefits, the doctors and hospitals that are part of the plan and what the employees really need. The best plan can offer protection and help your business stay ahead in the California job market.
 
-
+![alt](https://substackcdn.com/image/fetch/$s_!nTbH!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3073b949-d865-43da-b629-5d3901759325_910x800.jpeg)
 
 **1. Learn About What Your Employees Need**
 
